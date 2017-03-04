@@ -1,5 +1,5 @@
 * [[オブジェクトテンプレートパターン]]
-* Protoｔypeパターン
+* Prototypeパターン
 * Singletonパターン
 * Object Poolパターン
 * Factory Methodパターン
