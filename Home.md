@@ -33,6 +33,8 @@
 
 * [デザインパターン入門](http://www.ie.u-ryukyu.ac.jp/~e085739/java.it.html)
 
+* [矢沢久雄の早わかりGoFデザインパターン](http://itpro.nikkeibp.co.jp/article/COLUMN/20051201/225570/)
+
 * [Javaプログラマのためのデザインパターン入門](http://objectclub.jp/technicaldoc/pattern/DPforJavaProgrammers)
 
 * [サルでもわかる 逆引きデザインパターン](http://www.nulab.co.jp/designPatterns/designPatterns1/designPatterns1-1.html)
