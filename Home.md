@@ -13,6 +13,8 @@
 
 * [Android: Picassoで使われているデザインパターン](http://satoshun.github.io/2015/06/reading_picasso/)
 
+* [デザインパターンをObjective-Cで](http://monopocket.jp/todo/objective-c-design-pattern/)
+
 #### Template Methodパターン
 * [Template Methodパターンの実装あれこれ](http://enterprisegeeks.hatenablog.com/entry/2014/09/01/094500)
 
