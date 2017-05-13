@@ -35,6 +35,8 @@
 
 * [Javaプログラマのためのデザインパターン入門](http://objectclub.jp/technicaldoc/pattern/DPforJavaProgrammers)
 
+* [サルでもわかる 逆引きデザインパターン](http://www.nulab.co.jp/designPatterns/designPatterns1/designPatterns1-1.html)
+
 * [GoFデザインパターンを、Javaで活用するための一覧表](http://language-and-engineering.hatenablog.jp/entry/20120330/p1)
 
 * [GoFのデザインパターンまとめ](http://qiita.com/shoheiyokoyama/items/67faa46dfff0a6bc35e1#_reference-b620dd1b453bcfe1c90f)
