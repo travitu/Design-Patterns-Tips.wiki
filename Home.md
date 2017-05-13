@@ -62,3 +62,6 @@
 
 #### Observerパターン
 * [Applicationクラスを使ってObserverパターンを実装する](http://qiita.com/gari_jp/items/ca8d2ccf3cf350866ccb)
+
+#### Adapterパターン
+* [GoFのデザインパターンをJavaで実装して理解する Adapter編](https://www.xmisao.com/2014/01/09/gof-designpattern-java-adapter.html)
