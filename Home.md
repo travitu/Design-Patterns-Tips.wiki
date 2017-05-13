@@ -1,16 +1,25 @@
 ## 参考情報
 * [wikipediaデザインパターン](https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3_(%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2))
 
+* [保存版！デザインパターンGoF23](http://www.bloguchi.info/886)
+
+* [デザインパターン入門](http://www.ie.u-ryukyu.ac.jp/~e085739/java.it.html)
+
+* [Javaプログラマのためのデザインパターン入門](http://objectclub.jp/technicaldoc/pattern/DPforJavaProgrammers)
+
 * [GoFデザインパターンを、Javaで活用するための一覧表](http://language-and-engineering.hatenablog.jp/entry/20120330/p1)
 
 * [GoFのデザインパターンまとめ](http://qiita.com/shoheiyokoyama/items/67faa46dfff0a6bc35e1#_reference-b620dd1b453bcfe1c90f)
 
-* [保存版！デザインパターンGoF23](http://www.bloguchi.info/886)
-
-* [デザインパターン入門](http://www.ie.u-ryukyu.ac.jp/~e085739/java.it.html)
+* [Android: Picassoで使われているデザインパターン](http://satoshun.github.io/2015/06/reading_picasso/)
 
 #### Template Methodパターン
 * [Template Methodパターンの実装あれこれ](http://enterprisegeeks.hatenablog.com/entry/2014/09/01/094500)
 
 #### Builderパターン
 * [Javaで書くBuilderパターンのパターン](http://qiita.com/disc99/items/840cf9936687f97a482b)
+
+* [Builderパターンとは](http://promamo.com/?p=4176)
+
+#### Observerパターン
+* [Applicationクラスを使ってObserverパターンを実装する](http://qiita.com/gari_jp/items/ca8d2ccf3cf350866ccb)
