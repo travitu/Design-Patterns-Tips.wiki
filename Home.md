@@ -44,9 +44,9 @@
 
 * [GoFのデザインパターンまとめ](http://qiita.com/shoheiyokoyama/items/67faa46dfff0a6bc35e1#_reference-b620dd1b453bcfe1c90f)
 
-* [デザインパターンを読み解く](http://www.happiese.com/system/dpattern.html)
-
 * [GoFデザインパターンの図](http://pw.tech-arts.co.jp/download/design_pattern/)
+
+* [デザインパターンを読み解く](http://www.happiese.com/system/dpattern.html)
 
 * [Android: Picassoで使われているデザインパターン](http://satoshun.github.io/2015/06/reading_picasso/)
 
