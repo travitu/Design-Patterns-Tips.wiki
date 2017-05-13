@@ -130,5 +130,5 @@ public class Client {
 * http://www.bloguchi.info/1158
 * http://www.ie.u-ryukyu.ac.jp/~e085739/java.it.3.html
 * http://promamo.com/?p=4176
-* Telescoping pattern
+* Telescoping pattern  
 http://codethataint.com/blog/telescoping-constructor-pattern-java/
