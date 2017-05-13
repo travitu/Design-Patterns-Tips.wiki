@@ -6,7 +6,7 @@
 * [[Object Pool Pattern]]
 * [[Factory Method Pattern]]
 * [[Abstract Factory Pattern]]
-* [[Builder Pattern]]
+* [Builder Pattern](Builder)
 ### 構造に関するパターン
 * [[Adapter Pattern]]
 * [[Briddge Pattern]]
