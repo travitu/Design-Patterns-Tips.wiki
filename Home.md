@@ -56,6 +56,7 @@
 
 #### Template Methodパターン
 * [Template Methodパターンの実装あれこれ](http://enterprisegeeks.hatenablog.com/entry/2014/09/01/094500)
+* [Template Methodパターン](http://www.aerith.net/design/TemplateMethod-j.html)
 
 #### Builderパターン
 * [Javaで書くBuilderパターンのパターン](http://qiita.com/disc99/items/840cf9936687f97a482b)
