@@ -64,6 +64,7 @@ public class Client {
 ```
 
 ### その他、参考情報など
-
+* http://www.aerith.net/design/TemplateMethod-j.html
+* http://www.ie.u-ryukyu.ac.jp/~e085739/java.it.14.html
 * http://www.nulab.co.jp/designPatterns/designPatterns3/designPatterns3-1.html
 * http://enterprisegeeks.hatenablog.com/entry/2014/09/01/094500
