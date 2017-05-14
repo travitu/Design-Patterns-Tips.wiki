@@ -48,6 +48,8 @@
 
 * [デザインパターンを読み解く](http://www.happiese.com/system/dpattern.html)
 
+* [5分で分るJavaデザインパターン](https://geechs-magazine.com/tag/tech/20160304)
+
 * [Android: Picassoで使われているデザインパターン](http://satoshun.github.io/2015/06/reading_picasso/)
 
 * [デザインパターンをObjective-Cで](http://monopocket.jp/todo/objective-c-design-pattern/)
